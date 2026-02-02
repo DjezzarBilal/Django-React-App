@@ -55,7 +55,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'api',
-    'django_rest_framework',
+    'rest_framework',
     'corsheaders',
 ]
 
